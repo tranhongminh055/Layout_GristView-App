@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Custom_ListView-App</string>
+    <string name="title_activity_sub">Sub Activity</string>
+</resources>
